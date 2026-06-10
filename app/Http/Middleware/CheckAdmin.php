@@ -17,7 +17,7 @@ public function handle(Request $request, Closure $next): Response
 {
     // Verificamos si el usuario está logueado Y si es administrador
     if (auth()->check() && auth()->user()->is_admin) {
-        return $next($request); // Déjalo pasar al CRUD
+        return $next($request); // Si es admin, dejamos pasar la solicitud
     }
 
     // Si no es admin, lo mandamos a la página principal con un mensaje (o un error 403)
