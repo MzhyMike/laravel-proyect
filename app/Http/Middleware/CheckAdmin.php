@@ -20,6 +20,11 @@ public function handle(Request $request, Closure $next): Response
         return $next($request); // Si no es admin, continúa con la solicitud
     }
 
+    // Si el usuario no está logueado, lo mandamos a la página de login
+    if (!auth()->check()) {
+        return redirect('/login')->with('error', 'Debes iniciar sesión para acceder a esta sección.');
+    }
+
     // Si no es admin, lo mandamos a la página principal con un mensaje (o un error 403)
     return redirect('/')->with('error', 'Acceso denegado. Zona exclusiva para Admins.');
 }
