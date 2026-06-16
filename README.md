@@ -1,59 +1,53 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+SK8 LIFE - Catálogo de Tienda de Skate
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Este proyecto resuelve la fragmentación digital en la comunidad del skateboarding, centralizando la experiencia en una única aplicación web robusta y segura. La plataforma integra de forma orgánica un módulo informático de noticias gestionado mediante Joomla, junto con un comercio electrónico funcional para la adquisición de repuestos técnicos, indumentaria y accesorios.
 
-## About Laravel
+##  Características Principales
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+* **Catálogo Dinámico:** Navegación optimizada por categorías de productos con persistencia de datos y un carrito de compras funcional.
+* **Gestión de Roles:** Separación estricta entre clientes convencionales y usuarios administradores.
+* **Módulo de Cliente:** Acceso al catálogo interactivo y simulación de transacciones mediante una pasarela de pagos.
+* **Panel Administrativo:** Entorno blindado con operaciones CRUD para el control total del inventario de productos y la gestión ágil de usuarios.
+* **Reportes PDF:** Generación automática de reportes ejecutivos para auditorías de stock utilizando la librería DomPDF.
+* **Seguridad Avanzada:** Autenticación, registro y protección de rutas gestionados mediante Laravel Breeze y Middlewares nativos del framework.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+##  Tecnologías y Herramientas
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+* **Backend:** PHP y el ecosistema del framework Laravel (Arquitectura MVC).
+* **Frontend:** Tailwind CSS para un diseño estético, moderno y responsivo adaptado a la cultura urbana.
+* **Base de Datos:** MySQL gestionado a través del entorno de servidor local XAMPP.
 
-## Learning Laravel
+##  Instrucciones de Instalación Local
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+Para levantar este proyecto en tu máquina, sigue estos pasos:
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+1. **Clonar el repositorio:**
+   ```bash
+   https://github.com/MzhyMike/laravel-proyect.git
+2. **Instalar dependencias de PHP:**
+   ```bash
+   composer install
+3. **Instalar dependencias de Frontend (Vite/Tailwind):**
+      ```bash
+    npm install
+    npm run dev
+4. **Configurar el entorno:**
+Copia el archivo .env.example, renómbralo a .env y configura las credenciales de la base de datos local.  Fragmento de código:
+    ```bash
+    DB_CONNECTION=mysql 
+    DB_HOST=127.0.0.1 
+    DB_PORT=3307 
+    DB_DATABASE=sk8_life 
+    DB_USERNAME=root 
+    DB_PASSWORD= 
 
-## Laravel Sponsors
+5. **Generar la Key de la aplicación:Bash**
+    ```bash
+    php artisan key:generate
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+6. **Migrar la base de datos:**
+    ```bash
+   php artisan migrate
+7. **Levantar el servidor local:**
+    ```bash
+   php artisan serve
